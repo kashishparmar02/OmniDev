@@ -19,7 +19,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@omnidev/core": "*",
     "@omnidev/provider-bitbucket": "*",
     "@omnidev/provider-github": "*",
